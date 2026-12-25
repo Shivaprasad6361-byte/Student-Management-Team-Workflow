@@ -20,3 +20,7 @@ python main.py
 
 ## Developer
 Shivaprasad B.
+
+## Git Pull Practice
+This update was made from the second clone
+to practice collaboration using Git pull.
