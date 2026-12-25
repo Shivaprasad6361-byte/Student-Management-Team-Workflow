@@ -1,0 +1,28 @@
+# Employee Management System
+
+## Project Description
+
+A Python-based Employee Management System to manage employees, departments, and salaries.
+
+## Features
+
+- Add Employee
+- Display Employees
+- Search Employee
+- Add Department
+- Display Departments
+- Calculate Employee Salary
+
+## Technologies
+
+- Python 3
+
+## How to Run
+
+1. Install Python 3.
+2. Open the project folder.
+3. Run `python main.py`.
+
+## Git Workflow
+
+This project demonstrates Git commits, feature branches, fetch, rebase, Pull Requests, and merging.
