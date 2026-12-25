@@ -26,3 +26,6 @@ A Python-based Employee Management System to manage employees, departments, and 
 ## Git Workflow
 
 This project demonstrates Git commits, feature branches, fetch, rebase, Pull Requests, and merging.
+## Remote Update Practice
+
+Updated from a second clone to practice Git fetch and rebase.
