@@ -1,5 +1,5 @@
 from student import add_student, display_students
-from course import display_courses, add_course
+from course import display_courses, add_course, search_course
 from welcome import welcome_message
 
 def main():
@@ -10,7 +10,8 @@ def main():
         print("2. Display Students")
         print("3. Display Courses")
         print("4. Add Course")
-        print("5. Exit")
+        print("5. Search Course")
+        print("6. Exit")
 
         choice = input("Enter your choice: ")
 
@@ -23,6 +24,8 @@ def main():
         elif choice == "4":
             add_course()
         elif choice == "5":
+            search_course()
+        elif choice == "6":
             print("Thank you for using the application!")
             break
         else:

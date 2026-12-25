@@ -12,3 +12,10 @@ def add_course():
         print("Course added successfully!")
     else:
         print("Invalid or duplicate course.")
+
+def search_course():
+    name = input("Enter course name to search: ")
+    if name.lower() in [course.lower() for course in courses]:
+        print(f"{name} course is available.")
+    else:
+        print(f"{name} course is not available.")
