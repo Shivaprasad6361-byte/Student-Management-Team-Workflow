@@ -5,10 +5,14 @@ employees = []
 def add_employee():
     print("\n--- Add Employee ---")
 
-    emp_id = input("Enter Employee ID: ")
-    name = input("Enter Employee Name: ")
-    designation = input("Enter Designation: ")
-    department = input("Enter Department: ")
+    emp_id = input("Enter Employee ID: ").strip()
+    name = input("Enter Employee Name: ").strip()
+    designation = input("Enter Designation: ").strip()
+    department = input("Enter Department: ").strip()
+
+    if not emp_id or not name or not designation or not department:
+        print("All employee details are required!")
+        return
 
     for emp in employees:
         if emp["id"] == emp_id:
@@ -42,7 +46,7 @@ def display_employees():
 
 
 def search_employee():
-    emp_id = input("Enter Employee ID to search: ")
+    emp_id = input("Enter Employee ID to search: ").strip()
 
     for emp in employees:
         if emp["id"] == emp_id:
