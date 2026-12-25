@@ -39,7 +39,14 @@ Updated from a second clone to practice Git fetch and rebase.
 Employee records should be validated before saving.
 
 Updated from a second clone to practice Git fetch and rebase.
-=======
+
+
 ## Employee Validation
 Employee records should be validated before saving.
+<<<<<<< HEAD
 >>>>>>> 3850785 (Document employee validation workflow)
+=======
+
+## Department Validation
+
+Department information should be checked before registration.
