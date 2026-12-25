@@ -5,8 +5,17 @@ departments = []
 def add_department():
     print("\n--- Add Department ---")
 
-    dept_id = input("Enter Department ID: ")
-    dept_name = input("Enter Department Name: ")
+    dept_id = input("Enter Department ID: ").strip()
+    dept_name = input("Enter Department Name: ").strip()
+
+    if not dept_id or not dept_name:
+        print("Department ID and name are required!")
+        return
+
+    for dept in departments:
+        if dept["id"] == dept_id:
+            print("Department ID already exists!")
+            return
 
     department = {
         "id": dept_id,
