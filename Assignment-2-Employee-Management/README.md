@@ -26,6 +26,20 @@ A Python-based Employee Management System to manage employees, departments, and 
 ## Git Workflow
 
 This project demonstrates Git commits, feature branches, fetch, rebase, Pull Requests, and merging.
+<<<<<<< HEAD
+## Remote Update Practice
+
+
 ## Remote Update Practice
 
 Updated from a second clone to practice Git fetch and rebase.
+
+## Employee Validation
+
+Employee records should be validated before saving.
+
+Updated from a second clone to practice Git fetch and rebase.
+=======
+## Employee Validation
+Employee records should be validated before saving.
+>>>>>>> 3850785 (Document employee validation workflow)
