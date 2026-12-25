@@ -24,3 +24,7 @@ Shivaprasad B.
 ## Git Pull Practice
 This update was made from the second clone
 to practice collaboration using Git pull.
+
+## Remote Update for Rebase
+This change was pushed from the second clone
+to practice Git fetch and rebase.
